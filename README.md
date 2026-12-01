@@ -65,6 +65,21 @@ I'm always looking to learn, collaborate and build meaningful technology.
 
 ## 🚀 Projects
 
+### 📚 [Multi-Library Management System](https://github.com/YashvardhanSK/library-management-system)
+
+A Java-based CLI application for managing multiple library branches, book inventories, member registrations and borrowing operations.
+
+**Key Features:**
+- Modular object-oriented architecture
+- Efficient HashMap-based inventory management
+- Input validation and exception handling
+- Four passing automated test suites
+- UML class diagram and technical documentation
+
+**Tech Stack:** Java 17 | OOP | Data Structures | Git | Linux
+
+[View Repository](https://github.com/YashvardhanSK/library-management-system) • [Source Code](https://github.com/YashvardhanSK/library-management-system/tree/main/src) • [Automated Tests](https://github.com/YashvardhanSK/library-management-system/tree/main/tests)
+
 ## 📊 GitHub Stats
 
 <p align="center">
